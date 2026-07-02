@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Immersive 3D portfolio for Sachin Bista" />
+    <title>Sachin Bista | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+
+    <div class="page-shell">
+      <nav class="navbar">
+        <div class="brand">SACHIN BISTA</div>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <section class="hero" id="home">
+        <div class="panel hero-panel">
+          <div class="hero-grid">
+            <div>
+              <span class="eyebrow">BSc. CSIT · Nepal</span>
+              <h1>Sachin Bista</h1>
+              <p class="lead">BSc. CSIT student and aspiring software developer from Rupandehi, Nepal, crafting thoughtful digital experiences with curiosity and discipline.</p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="#projects">View My Work</a>
+                <a class="btn btn-secondary" href="#contact">Let’s Connect</a>
+              </div>
+            </div>
+            <div class="hero-card">
+              <div class="orbital-ring"></div>
+              <div class="stat">C/C++</div>
+              <div class="stat">Java & Web</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="panel reveal">
+          <h2 class="section-title">About Me</h2>
+          <p class="section-copy">A passionate and dedicated BSc. CSIT student from Rupandehi, Nepal, with a strong foundation in computer science principles and a growing interest in software development. I blend technical skills in programming with an understanding of management, project lifecycle, and practical problem solving.</p>
+          <div class="grid-2">
+            <div class="card">
+              <h3>What drives me</h3>
+              <p class="section-copy">I enjoy turning ideas into reliable software through steady learning, experimentation, and hands-on practice.</p>
+            </div>
+            <div class="card">
+              <h3>Current focus</h3>
+              <p class="section-copy">Strengthening my command of JavaScript, web technologies, and software engineering fundamentals while building polished projects.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="panel reveal">
+          <h2 class="section-title">Skills & Strengths</h2>
+          <p class="section-copy">My learning path spans programming, system thinking, and collaborative software development.</p>
+          <div class="skills-wrap">
+            <div class="skill-item">
+              <div class="skill-ring" style="--level: 90%;" data-label="C"></div>
+              <div>
+                <strong>C / C++</strong>
+                <div class="section-copy">Coursework, practice, and problem solving.</div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-ring" style="--level: 84%;" data-label="Java"></div>
+              <div>
+                <strong>Java OOP</strong>
+                <div class="section-copy">Strong foundation in object-oriented concepts.</div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-ring" style="--level: 72%;" data-label="JS"></div>
+              <div>
+                <strong>JavaScript</strong>
+                <div class="section-copy">Currently learning DOM and interactivity.</div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-ring" style="--level: 80%;" data-label="Web"></div>
+              <div>
+                <strong>HTML / CSS</strong>
+                <div class="section-copy">Practiced and building responsive interfaces.</div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-ring" style="--level: 78%;" data-label="SE"></div>
+              <div>
+                <strong>SDLC & Agile</strong>
+                <div class="section-copy">Theoretical knowledge and applied understanding.</div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-ring" style="--level: 86%;" data-label="Logic"></div>
+              <div>
+                <strong>Algorithms</strong>
+                <div class="section-copy">Core strength in logic and structured thinking.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="panel reveal">
+          <h2 class="section-title">Selected Projects</h2>
+          <div class="grid-3">
+            <div class="card tilt-card">
+              <h3>C Programming Assignments</h3>
+              <p class="section-copy">Complex problem solving using loops, arrays, pointers, recursion, and logical design.</p>
+              <p><strong>Skills:</strong> C, Algorithm Design, Logical Reasoning</p>
+            </div>
+            <div class="card tilt-card">
+              <h3>Java OOP Applications</h3>
+              <p class="section-copy">Console-based applications demonstrating encapsulation, inheritance, polymorphism, and abstraction.</p>
+              <p><strong>Skills:</strong> Java, OOP, Class Design</p>
+            </div>
+            <div class="card tilt-card">
+              <h3>Software Engineering Case Study</h3>
+              <p class="section-copy">Mini case study covering SDLC models, UML diagrams, requirement analysis, and documentation.</p>
+              <p><strong>Skills:</strong> SDLC, UML, Documentation</p>
+            </div>
+            <div class="card tilt-card">
+              <h3>Static Personal Website</h3>
+              <p class="section-copy">Built a responsive portfolio site from scratch using HTML and CSS with a clean visual structure.</p>
+              <p><strong>Skills:</strong> HTML5, CSS3, Responsive Design</p>
+            </div>
+            <div class="card tilt-card">
+              <h3>JavaScript Fundamentals</h3>
+              <p class="section-copy">In progress — focused on DOM manipulation, event handling, and interactive web development.</p>
+              <p><strong>Skills:</strong> JavaScript, Interactivity</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="education">
+        <div class="panel reveal">
+          <h2 class="section-title">Education</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <h3>SEE</h3>
+              <p>Araniko English Boarding School · GPA: 3.25</p>
+            </div>
+            <div class="timeline-item">
+              <h3>+2 Science</h3>
+              <p>St. Joseph English Secondary School · 2075–2078 B.S. · GPA: 3.57</p>
+            </div>
+            <div class="timeline-item">
+              <h3>BSc. CSIT</h3>
+              <p>Tribhuvan University / Affiliated College · 2080 B.S. – Present · Actively pursuing</p>
+              <p class="section-copy">Relevant coursework: Java Programming, Data Structures & Algorithms, Software Engineering, Operating Systems, Database Management, Web Technologies.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="panel reveal">
+          <div class="contact-grid">
+            <div>
+              <h2 class="section-title">Contact</h2>
+              <p class="section-copy">I’m open to learning opportunities, internships, and collaborative projects. I’d love to hear from you.</p>
+              <div class="contact-list">
+                <div class="contact-item"><strong>Email:</strong> <a href="mailto:sachinbista2102@gmail.com">sachinbista2102@gmail.com</a></div>
+                <div class="contact-item"><strong>Phone:</strong> +977 9867418402</div>
+                <div class="contact-item"><strong>Location:</strong> Rupandehi, Nepal</div>
+              </div>
+            </div>
+            <form>
+              <input type="text" placeholder="Your name" />
+              <input type="email" placeholder="Your email" />
+              <textarea placeholder="Your message"></textarea>
+              <a class="btn btn-primary" href="mailto:sachinbista2102@gmail.com">Send Message</a>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer>Crafted with immersive 3D motion, performance-minded visuals, and a cosmic aesthetic.</footer>
+
+    <script src="https://unpkg.com/three@0.161.0/build/three.min.js"></script>
+    <script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://unpkg.com/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
